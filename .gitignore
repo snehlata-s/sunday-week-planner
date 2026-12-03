@@ -1,0 +1,3 @@
+tracking/grades.csv
+plan/*
+!plan/.gitkeep
